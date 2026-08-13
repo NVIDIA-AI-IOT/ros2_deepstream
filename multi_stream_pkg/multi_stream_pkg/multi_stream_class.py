@@ -343,8 +343,6 @@ class InferencePublisher(Node):
             saved_count["stream_"+str(i)]=0
             print("Creating source_bin ",i," \n ")
             uri_name=input_sources[i]
-            if uri_name.find("rtsp://") == 0 :
-                is_live = True
             source_bin=self.create_source_bin(i, uri_name)
             if not source_bin:
                 sys.stderr.write("Unable to create source bin \n")
